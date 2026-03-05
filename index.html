@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+        <title>My Portfolio</title>
+    </head>
+    <body>
+        <header class="l-header">
+            <nav class="nav bd-grid">
+                <div>
+<a href="#" class="nav__logo">
+    <svg width="200" height="45" viewBox="0 0 200 45" xmlns="http://www.w3.org/2000/svg">
+        <text
+            x="50%"
+            y="55%"
+            dominant-baseline="middle"
+            text-anchor="middle"
+            font-family="Poppins, sans-serif"
+            font-weight="700"
+            font-size="22"
+            fill="#4070f4"
+            letter-spacing="2"
+        >YUSRA MAGSI</text>
+    </svg>
+</a>
+                </div>
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                        <li class="nav__item"><a href="#portfolio" class="nav__link">Project</a></li>
+                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                    </ul>
+                    <div class="nav__theme-toggle-mobile">
+                        <i class='bx bx-moon theme-toggle' id="theme-toggle-mobile"></i>
+                    </div>
+                </div>
+                <div class="nav__actions">
+                    <i class='bx bx-moon theme-toggle' id="theme-toggle-desktop"></i>
+                    <div class="nav__toggle" id="nav-toggle">
+                        <span class="hamburger"></span>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="l-main">
+            <section class="home bd-grid" id="home">
+                <div class="home__data">
+                    <h1 class="home__title"><br>I'm <span class="home__title-color">Yusra</span><br> Website Developer</h1>
+                    <a href="#contact" class="button">Contact</a>
+                </div>
+                <div class="home__social">
+                    <a href="https://www.linkedin.com/in/debashis-satpathy-532736113/" class="home__social-icon"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://discord.com/" class="home__social-icon"><i class='bx bxl-discord'></i></a>
+                    <a href="https://github.com/satpathyy" class="home__social-icon"><i class='bx bxl-github'></i></a>
+                </div>
+                <div class="home__img">
+                    <img src="me.JPG" alt="">
+                </div>
+            </section>
+
+            <section class="about section" id="about">
+                <h2 class="section-title">About</h2>
+                <div class="about__container bd-grid">
+                    <div class="about__img">
+                        <img src="about.jpg" alt="">
+                    </div>
+                    <div>
+                        <h2 class="about__subtitle">I'am Yusra Magsi</h2>
+                        <p class="about__text">Diploma student at NED with hands-on experience in front-end web development (HTML, CSS, Java) and a strong interest in Android development and machine learning. Seeking a summer internship to apply technical skills and contribute to innovative projects.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="skills section" id="skills">
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills__icons-container">
+    
+        <div class="skills__icons-row">
+            <div class="skills__icon-box">
+                <img src="html.png" alt="HTML">
+                <span>HTML</span>
+            </div>
+            <div class="skills__icon-box">
+                <img src="css.png" alt="CSS">
+                <span>CSS</span>
+            </div>
+            <div class="skills__icon-box">
+                <img src="js.png" alt="JavaScript">
+                <span>JavaScript</span>
+            </div>
+        </div>
+     
+        <div class="skills__icons-row skills__icons-row--center">
+            <div class="skills__icon-box">
+                <img src="php.png" alt="PHP">
+                <span>PHP</span>
+            </div>
+            <div class="skills__icon-box">
+                <img src="mysql.png" alt="MySQL">
+                <span>MySQL</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+           <section class="portfolio section" id="portfolio">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects__grid">
+        <div class="project__card" onclick="openLightbox('project1.png', 'Project 1')">
+            <img src="project1.png" alt="Project 1">
+            <div class="project__overlay"><i class='bx bx-zoom-in'></i></div>
+            <p class="project__label">Project 1</p>
+        </div>
+        <div class="project__card" onclick="openLightbox('project2.png', 'Project 2')">
+            <img src="project2.png" alt="Project 2">
+            <div class="project__overlay"><i class='bx bx-zoom-in'></i></div>
+            <p class="project__label">Project 2</p>
+        </div>
+        <div class="project__card" onclick="openLightbox('project3.png', 'Project 3')">
+            <img src="project3.png" alt="Project 3">
+            <div class="project__overlay"><i class='bx bx-zoom-in'></i></div>
+            <p class="project__label">Project 3</p>
+        </div>
+    </div>
+
+ 
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <div class="lightbox__content" onclick="event.stopPropagation()">
+            <button class="lightbox__close" onclick="closeLightbox()"><i class='bx bx-x'></i></button>
+            <img src="" alt="" id="lightbox-img">
+            <p id="lightbox-caption"></p>
+        </div>
+    </div>
+</section>
+           
+<section class="contact section" id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact__container bd-grid">
+        <form class="contact__form" id="contactForm">
+            <div class="contact__field">
+                <input type="text" placeholder="Name" name="name" id="contactName" class="contact__input">
+                <span class="contact__error" id="nameError">⚠ Please enter your name</span>
+            </div>
+            <div class="contact__field">
+                <input type="email" placeholder="Email" name="email" id="contactEmail" class="contact__input">
+                <span class="contact__error" id="emailError">⚠ Please enter your email</span>
+            </div>
+            <div class="contact__field">
+                <textarea cols="0" rows="10" name="message" id="contactMsg" placeholder="Message" class="contact__input"></textarea>
+                <span class="contact__error" id="msgError">⚠ Please enter your message</span>
+            </div>
+            <button type="button" onclick="submitForm()" class="contact__button button">Submit</button>
+        </form>
+    </div>
+
+    
+    <div class="success__overlay" id="successOverlay" onclick="closeSuccess()">
+        <div class="success__box" onclick="event.stopPropagation()">
+            <div class="success__icon"><i class='bx bx-check-circle'></i></div>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out. I'll get back to you soon.</p>
+            <button class="button" onclick="closeSuccess()">OK</button>
+        </div>
+    </div>
+</section>
+        </main>
+
+        <footer class="footer">
+            <p class="footer__title">Yusra</p>
+            <div class="footer__social">
+                <a href="https://www.facebook.com/" class="footer__icon"><i class='bx bxl-facebook'></i></a>
+                <a href="https://www.instagram.com/kushandwaffles/" class="footer__icon"><i class='bx bxl-instagram'></i></a>
+                <a href="https://twitter.com/satpathyy" class="footer__icon"><i class='bx bxl-twitter'></i></a>
+            </div>
+            <p>&#169; 2021 copyright all right reserved</p>
+        </footer>
+
+        <script src="https://unpkg.com/scrollreveal"></script>
+        <script src="main.js"></script>
+
+
+
+
+    </body>
+</html>
